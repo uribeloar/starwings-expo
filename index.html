@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starwings Expo — Sports Bar de alitas en Plaza del Sol, Guadalajara | Alitas, hamburguesas y los partidos</title>
+<meta name="description" content="Starwings Expo, sports bar en Jardines Plaza del Sol, Guadalajara: alitas, hamburguesas, cortes, botana y cerveza bien fría mientras ves los partidos. La casa de #SteelersNation. Pide por WhatsApp o a domicilio.">
+<meta name="theme-color" content="#ffb612">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏈</text></svg>">
+<meta property="og:type" content="restaurant.restaurant">
+<meta property="og:title" content="Starwings Expo — Sports Bar de alitas en Plaza del Sol">
+<meta property="og:description" content="Alitas, hamburguesas y cerveza fría mientras ves los partidos. La casa de #SteelersNation en Guadalajara.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:locale" content="es_MX">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = { theme: { extend: {
+  colors: {
+    noche:'#0f0f0f', noche2:'#1a1a19', noche3:'#26241f',
+    oro:'#ffb612', orod:'#d99a08', acero:'#a5acaf', crema:'#f4f2ea', cremadim:'#b7b5ab',
+  },
+  fontFamily: { display:['"Archivo Black"','sans-serif'], body:['Barlow','system-ui','sans-serif'], cond:['"Barlow Condensed"','sans-serif'] },
+} } };
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  html{scroll-behavior:smooth} body{background:#0f0f0f}
+  .disp{font-family:'Archivo Black',sans-serif}
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+  .hair{background:linear-gradient(90deg,transparent,#ffb612,transparent)}
+  .card-sh{box-shadow:0 18px 46px -22px rgba(0,0,0,.9),0 0 0 1px rgba(255,182,18,.16) inset}
+  input,select{color-scheme:dark}
+</style>
+</head>
+<body class="font-body text-crema bg-noche antialiased overflow-x-hidden selection:bg-oro selection:text-noche">
+
+<div class="fixed top-0 inset-x-0 z-[60] h-1.5" style="background:linear-gradient(90deg,#ffb612 0 50%,#0f0f0f 50% 100%)" aria-hidden="true"></div>
+
+<!-- ===================== NAV ===================== -->
+<header id="nav" class="fixed top-1.5 inset-x-0 z-50 transition-all duration-300">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6">
+    <div class="flex items-center justify-between h-16 sm:h-[74px]">
+      <a href="#top" class="flex items-center gap-2.5 leading-none">
+        <span class="text-2xl">🏈</span>
+        <span class="flex flex-col">
+          <span class="disp uppercase text-crema text-lg sm:text-xl leading-none">Starwings <span class="text-oro">Expo</span></span>
+          <span class="font-cond uppercase tracking-[.3em] text-oro text-[9px] sm:text-[10px]">Sports Bar · GDL</span>
+        </span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 font-cond uppercase tracking-wide text-sm text-cremadim">
+        <a href="#nosotros" class="hover:text-oro transition">El Bar</a>
+        <a href="#antojos" class="hover:text-oro transition">Antojos</a>
+        <a href="#carta" class="hover:text-oro transition">Carta</a>
+        <a href="#ubicacion" class="hover:text-oro transition">Ubicación</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://instagram.com/starwings_expogdl" target="_blank" rel="noopener" aria-label="Instagram" class="text-cremadim hover:text-oro transition"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="#pedir" class="hidden sm:inline-flex items-center gap-2 rounded-full bg-oro text-noche font-700 text-sm px-4 py-2 hover:bg-orod transition shadow-lg shadow-oro/25">Pedir</a>
+        <button id="hamb" aria-label="Menú" class="md:hidden text-crema p-2 -mr-2"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div id="mobmenu" class="md:hidden overflow-hidden max-h-0 transition-all duration-500 bg-noche/97 backdrop-blur border-t border-oro/25">
+    <nav class="px-6 py-4 flex flex-col gap-1 font-cond uppercase tracking-wide text-cremadim">
+      <a href="#nosotros" class="py-2 border-b border-white/10 hover:text-oro">El Bar</a>
+      <a href="#antojos" class="py-2 border-b border-white/10 hover:text-oro">Antojos</a>
+      <a href="#carta" class="py-2 border-b border-white/10 hover:text-oro">Carta</a>
+      <a href="#ubicacion" class="py-2 border-b border-white/10 hover:text-oro">Ubicación</a>
+      <a href="#pedir" class="mt-3 mb-1 inline-flex justify-center rounded-full bg-oro text-noche font-700 px-5 py-3">Pedir por WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section id="top" class="relative min-h-[100svh] flex items-end overflow-hidden">
+  <img src="img/hero.jpg" alt="Ambiente de sports bar en Starwings Expo" class="absolute inset-0 w-full h-full object-cover object-center">
+  <div class="absolute inset-0" style="background:linear-gradient(180deg,rgba(10,10,10,.72) 0%,rgba(10,10,10,.3) 32%,rgba(10,10,10,.52) 60%,rgba(10,10,10,.96) 100%)"></div>
+  <div class="relative z-10 w-full">
+    <div class="mx-auto max-w-6xl px-5 sm:px-6 pb-14 sm:pb-20 pt-28">
+      <p class="reveal font-cond uppercase tracking-[.35em] text-oro text-xs sm:text-sm mb-3">Sports Bar · Plaza del Sol</p>
+      <h1 class="reveal d1 disp uppercase leading-[.86] text-[15vw] sm:text-8xl lg:text-9xl text-crema drop-shadow-[0_3px_20px_rgba(0,0,0,.6)]">Starwings <span class="text-oro">Expo</span></h1>
+      <p class="reveal d2 mt-5 max-w-xl text-lg sm:text-xl text-crema/90 leading-relaxed">
+        Alitas, hamburguesas y <span class="text-oro font-600">cerveza bien fría</span> mientras ves los partidos. La casa de <span class="text-oro font-600">#SteelersNation</span> en Guadalajara.
+      </p>
+      <div class="reveal d3 mt-6 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-cremadim font-cond uppercase tracking-wide">
+        <span class="inline-flex items-center gap-1.5"><span class="text-oro">★</span> 309 reseñas</span>
+        <span class="w-1 h-1 rounded-full bg-oro/60"></span><span>$200–300 por persona</span>
+        <span class="w-1 h-1 rounded-full bg-oro/60"></span><span>Jardines Plaza del Sol</span>
+      </div>
+      <div class="reveal d3 mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4">
+        <a href="#pedir" class="inline-flex items-center justify-center gap-2 rounded-full bg-oro text-noche font-700 text-base px-7 py-4 hover:bg-orod transition shadow-xl shadow-black/30">
+          <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 29l8.13-1.55a12 12 0 0 0 3.9.65h.01C22.68 28.1 28 22.7 28 16.06 28 9.42 22.68 3 16.04 3Zm0 21.9c-1.2 0-2.38-.2-3.5-.6l-.25-.1-4.83.92.98-4.7-.16-.24a9.9 9.9 0 0 1-1.52-5.24c0-5.5 4.48-9.98 10-9.98 5.5 0 9.96 4.48 9.96 9.98 0 5.5-4.47 9.96-9.96 9.96Zm5.46-7.46c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+          Pedir por WhatsApp
+        </a>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Starwings%20Expo%2C%20Av%20Mariano%20Otero%201408%2C%20Jardines%20Plaza%20del%20Sol%2C%20Guadalajara&destination_place_id=ChIJreqfW4atKIQROLsaJWqDah4" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full border-2 border-crema/50 text-crema font-600 text-base px-7 py-4 hover:bg-crema/10 transition">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Cómo llegar
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FRANJA ===================== -->
+<section class="relative bg-oro text-noche">
+  <div class="mx-auto max-w-6xl px-4 sm:px-6 py-5">
+    <ul class="flex flex-wrap justify-center gap-x-7 gap-y-2 text-center font-cond uppercase tracking-wide text-sm sm:text-base font-600">
+      <li class="reveal inline-flex items-center gap-2">🍗 Alitas & boneless</li>
+      <li class="reveal d1 inline-flex items-center gap-2">🍔 Hamburguesas</li>
+      <li class="reveal d1 inline-flex items-center gap-2">🍺 Cerveza fría</li>
+      <li class="reveal d2 inline-flex items-center gap-2">📺 Los partidos en vivo</li>
+      <li class="reveal d2 inline-flex items-center gap-2">🏈 Casa Steelers</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== NOSOTROS ===================== -->
+<section id="nosotros" class="relative bg-noche overflow-hidden">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 py-20 sm:py-28">
+    <div class="grid md:grid-cols-2 gap-10 lg:gap-16 items-center">
+      <div class="reveal">
+        <p class="font-cond uppercase tracking-[.3em] text-oro text-xs sm:text-sm mb-4">El Bar</p>
+        <h2 class="disp uppercase text-4xl sm:text-5xl leading-[1.02] text-crema">Aquí se ven<br><span class="text-oro">los partidos</span></h2>
+        <div class="mt-5 h-px w-24 hair"></div>
+        <p class="mt-6 text-lg text-crema/85 leading-relaxed">
+          <b>Starwings Expo</b> es de esos lugares para caer después del trabajo: unas buenas alitas, la cerveza bien fría y el partido en las pantallas. Somos la <b class="text-oro">casa oficial de #SteelersNation</b> en Guadalajara — pero aquí cabe toda la afición. Buen ambiente, servicio rápido y para toda la banda.
+        </p>
+        <div class="mt-7 flex flex-wrap gap-2.5 font-cond uppercase tracking-wide text-xs">
+          <span class="rounded-full border border-oro/25 bg-oro/10 px-4 py-1.5 text-cremadim">Consumo en el lugar</span>
+          <span class="rounded-full border border-oro/25 bg-oro/10 px-4 py-1.5 text-cremadim">Para llevar</span>
+          <span class="rounded-full border border-oro/25 bg-oro/10 px-4 py-1.5 text-cremadim">Entrega a domicilio</span>
+        </div>
+      </div>
+      <div class="reveal d1 relative">
+        <div class="absolute -inset-3 rounded-3xl bg-oro/15 blur-2xl"></div>
+        <img src="img/barra.jpg" alt="Barra con pantallas de los partidos en Starwings" class="relative rounded-2xl w-full h-auto card-sh">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ANTOJOS ===================== -->
+<section id="antojos" class="relative bg-noche2 overflow-hidden">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 py-20 sm:py-28">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="font-cond uppercase tracking-[.3em] text-oro text-xs sm:text-sm mb-3">Para la mesa</p>
+      <h2 class="disp uppercase text-4xl sm:text-5xl text-crema">Lo que se pide</h2>
+    </div>
+    <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+      <article class="reveal group rounded-2xl overflow-hidden bg-noche3 card-sh">
+        <div class="aspect-[4/5] overflow-hidden"><img src="img/alitas.jpg" alt="Alitas de pollo" class="w-full h-full object-cover group-hover:scale-105 transition duration-700"></div>
+        <div class="p-5"><h3 class="disp uppercase text-lg text-oro">Alitas</h3><p class="mt-1.5 text-sm text-crema/75 leading-relaxed">Orden de 10 con la salsa que aguantes: búfalo, atómica, BBQ, lemon pepper…</p></div>
+      </article>
+      <article class="reveal d1 group rounded-2xl overflow-hidden bg-noche3 card-sh">
+        <div class="aspect-[4/5] overflow-hidden"><img src="img/hamburguesa.jpg" alt="Hamburguesa con papas" class="w-full h-full object-cover group-hover:scale-105 transition duration-700"></div>
+        <div class="p-5"><h3 class="disp uppercase text-lg text-oro">Hamburguesas</h3><p class="mt-1.5 text-sm text-crema/75 leading-relaxed">Clásica, bacon cheese, Steeler o Texana. Todas con papas a la francesa.</p></div>
+      </article>
+      <article class="reveal d2 group rounded-2xl overflow-hidden bg-noche3 card-sh">
+        <div class="aspect-[4/5] overflow-hidden"><img src="img/papas.jpg" alt="Papas y botana" class="w-full h-full object-cover group-hover:scale-105 transition duration-700"></div>
+        <div class="p-5"><h3 class="disp uppercase text-lg text-oro">Para botanear</h3><p class="mt-1.5 text-sm text-crema/75 leading-relaxed">Papas, aros, nachos con queso, dedos de queso y salchipulpos.</p></div>
+      </article>
+      <article class="reveal d3 group rounded-2xl overflow-hidden bg-noche3 card-sh">
+        <div class="aspect-[4/5] overflow-hidden"><img src="img/cerveza.jpg" alt="Cervezas y micheladas" class="w-full h-full object-cover group-hover:scale-105 transition duration-700"></div>
+        <div class="p-5"><h3 class="disp uppercase text-lg text-oro">Cheve & micheladas</h3><p class="mt-1.5 text-sm text-crema/75 leading-relaxed">Nacional, artesanal y micheladas. Todo bien frío para el partido.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CARTA ===================== -->
+<section id="carta" class="relative bg-noche overflow-hidden">
+  <div class="mx-auto max-w-5xl px-5 sm:px-6 py-20 sm:py-28">
+    <div class="text-center reveal">
+      <p class="font-cond uppercase tracking-[.3em] text-oro text-xs sm:text-sm mb-3">El menú</p>
+      <h2 class="disp uppercase text-4xl sm:text-5xl text-crema">La carta</h2>
+    </div>
+    <div class="mt-12 grid md:grid-cols-2 gap-6 sm:gap-8">
+      <div class="reveal rounded-2xl bg-noche2 p-6 sm:p-7 card-sh">
+        <h3 class="disp uppercase text-2xl text-oro">Hamburguesas</h3>
+        <p class="text-xs text-cremadim/70 mb-3">Con vegetales, queso y papas a la francesa</p>
+        <div class="h-px w-full hair opacity-70 mb-4"></div>
+        <ul class="space-y-2.5 text-[15px]">
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Clásica</span><span class="text-oro font-700">$140</span></li>
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Bacon cheese burger</span><span class="text-oro font-700">$160</span></li>
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Bacon cheese burger doble</span><span class="text-oro font-700">$190</span></li>
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Steeler burger <span class="text-cremadim/60 text-sm">· tenders en salsa búfalo</span></span><span class="text-oro font-700">$165</span></li>
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Texana <span class="text-cremadim/60 text-sm">· BBQ y aros</span></span><span class="text-oro font-700">$190</span></li>
+        </ul>
+        <h3 class="disp uppercase text-2xl text-oro mt-6">Alitas & cortes</h3>
+        <div class="h-px w-full hair opacity-70 my-3"></div>
+        <ul class="space-y-2.5 text-[15px]">
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Alitas <span class="text-cremadim/60 text-sm">· orden de 10</span></span><span class="text-oro font-700">$160</span></li>
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Boneless / Tenders</span><span class="text-oro font-700">$160</span></li>
+          <li class="flex justify-between gap-3"><span class="text-crema/90">Arrachera / Rib eye <span class="text-cremadim/60 text-sm">· 300 g</span></span><span class="text-oro font-700">$285</span></li>
+        </ul>
+        <p class="mt-3 text-xs text-cremadim/70">Salsas: atómica · starwings · cajún · búfalo · cacahuate · parmesano · lemon pepper · BBQ</p>
+      </div>
+      <div class="reveal d1 space-y-6">
+        <div class="rounded-2xl bg-noche2 p-6 sm:p-7 card-sh">
+          <h3 class="disp uppercase text-2xl text-oro">Para botanear</h3>
+          <div class="h-px w-full hair opacity-70 my-3"></div>
+          <ul class="space-y-2.5 text-[15px]">
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Salchipulpos</span><span class="text-oro font-700">$75</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Papas a la francesa</span><span class="text-oro font-700">$85</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Papas gajo</span><span class="text-oro font-700">$95</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Nachos con queso</span><span class="text-oro font-700">$110</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Aros de cebolla / Jalapeños Philadelphia</span><span class="text-oro font-700">$115</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Dedos de queso</span><span class="text-oro font-700">$135</span></li>
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-noche2 p-6 sm:p-7 card-sh">
+          <h3 class="disp uppercase text-2xl text-oro">Bebidas</h3>
+          <div class="h-px w-full hair opacity-70 my-3"></div>
+          <ul class="space-y-2.5 text-[15px]">
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Cerveza nacional</span><span class="text-oro font-700">$50–60</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Cerveza artesanal <span class="text-cremadim/60 text-sm">· Minerva, Colimita</span></span><span class="text-oro font-700">$110</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Michelada cubana / clamato</span><span class="text-oro font-700">$100–110</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Naranjada / limonada / piñada</span><span class="text-oro font-700">$60–65</span></li>
+            <li class="flex justify-between gap-3"><span class="text-crema/90">Refresco / agua</span><span class="text-oro font-700">$30–45</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <p class="mt-8 text-center text-sm text-cremadim/70">Precios de referencia. Consulta disponibilidad al hacer tu pedido.</p>
+  </div>
+</section>
+
+<!-- ===================== GALERÍA ===================== -->
+<section class="relative bg-noche2">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 py-20 sm:py-24">
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <p class="font-cond uppercase tracking-[.3em] text-oro text-xs sm:text-sm mb-3">El ambiente</p>
+      <h2 class="disp uppercase text-4xl sm:text-5xl text-crema">Game day</h2>
+    </div>
+    <div class="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="reveal col-span-2 row-span-2 rounded-2xl overflow-hidden card-sh"><img src="img/barra.jpg" alt="Barra con pantallas" class="w-full h-full object-cover min-h-[240px]"></div>
+      <div class="reveal d1 rounded-2xl overflow-hidden card-sh"><img src="img/alitas.jpg" alt="Alitas" class="w-full h-full object-cover min-h-[120px]"></div>
+      <div class="reveal d1 rounded-2xl overflow-hidden card-sh"><img src="img/interior.jpg" alt="Interior del bar" class="w-full h-full object-cover min-h-[120px]"></div>
+      <div class="reveal d2 rounded-2xl overflow-hidden card-sh"><img src="img/billar.jpg" alt="Mesa de billar" class="w-full h-full object-cover min-h-[120px]"></div>
+      <div class="reveal d2 rounded-2xl overflow-hidden card-sh"><img src="img/hamburguesa.jpg" alt="Hamburguesa" class="w-full h-full object-cover min-h-[120px]"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESEÑAS ===================== -->
+<section class="relative bg-noche">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 py-20 sm:py-24">
+    <div class="text-center reveal">
+      <div class="inline-flex items-center gap-3 rounded-full border border-oro/25 bg-oro/10 px-5 py-2">
+        <span class="text-oro text-lg">★★★<span class="text-oro/40">★★</span></span>
+        <span class="font-cond uppercase tracking-wide text-sm text-crema">3.5 · 309 reseñas en Google</span>
+      </div>
+    </div>
+    <div class="mt-12 grid md:grid-cols-3 gap-5 sm:gap-6">
+      <figure class="reveal rounded-2xl bg-noche2 p-6 card-sh">
+        <div class="text-oro mb-3">★★★★★</div>
+        <blockquote class="text-crema/85 leading-relaxed">"Una buena opción para tomar una cerveza, unas buenas alitas y relajarse después del trabajo. Servicio amable y rápido."</blockquote>
+        <figcaption class="mt-4 font-cond uppercase tracking-wide text-sm text-cremadim">— Rafael C., Local Guide</figcaption>
+      </figure>
+      <figure class="reveal d1 rounded-2xl bg-noche2 p-6 card-sh">
+        <div class="text-oro mb-3">★★★★★</div>
+        <blockquote class="text-crema/85 leading-relaxed">"Excelentes hamburguesas y las papas muy ricas."</blockquote>
+        <figcaption class="mt-4 font-cond uppercase tracking-wide text-sm text-cremadim">— Reseña de Google</figcaption>
+      </figure>
+      <figure class="reveal d2 rounded-2xl bg-noche2 p-6 card-sh">
+        <div class="text-oro mb-3">★★★★★</div>
+        <blockquote class="text-crema/85 leading-relaxed">"Casa oficial de #SteelersNation. ¡Muy buen ambiente para ver el partido! 🖤💛"</blockquote>
+        <figcaption class="mt-4 font-cond uppercase tracking-wide text-sm text-cremadim">— Visitante de Google</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PEDIR ===================== -->
+<section id="pedir" class="relative bg-noche2 border-t border-oro/15">
+  <div class="mx-auto max-w-5xl px-5 sm:px-6 py-20 sm:py-28">
+    <div class="grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
+      <div class="reveal">
+        <p class="font-cond uppercase tracking-[.3em] text-oro text-xs sm:text-sm mb-3">¿Se antojan unas alitas?</p>
+        <h2 class="disp uppercase text-4xl sm:text-5xl leading-[.95]">Haz tu pedido<br><span class="text-oro">por WhatsApp</span></h2>
+        <p class="mt-5 text-lg text-crema/80 leading-relaxed">Déjanos tu orden y te la dejamos lista para recoger, para llevar o a domicilio.</p>
+        <div class="mt-6 space-y-2 text-crema/85">
+          <p class="flex items-center gap-3"><span class="text-oro">🕑</span> Mar a sáb 2:00–10:00 pm · dom 12:00–7:00 pm · lun cerrado</p>
+          <p class="flex items-center gap-3"><span class="text-oro">📞</span> <a href="tel:+523313068143" class="hover:text-oro transition">33 1306 8143</a></p>
+          <p class="flex items-center gap-3"><span class="text-oro"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></span> <a href="https://instagram.com/starwings_expogdl" target="_blank" rel="noopener" class="hover:text-oro transition">@starwings_expogdl</a></p>
+        </div>
+      </div>
+      <form id="form-pedido" class="reveal d1 rounded-2xl bg-noche p-6 sm:p-7 card-sh space-y-4">
+        <div>
+          <label class="block font-cond uppercase tracking-wide text-xs text-cremadim mb-1.5" for="p-nombre">Nombre</label>
+          <input id="p-nombre" type="text" required placeholder="Tu nombre" class="w-full rounded-xl bg-noche2 border border-white/10 focus:border-oro focus:ring-1 focus:ring-oro outline-none px-4 py-3 text-crema placeholder:text-cremadim/40">
+        </div>
+        <div>
+          <label class="block font-cond uppercase tracking-wide text-xs text-cremadim mb-1.5" for="p-tipo">¿Cómo lo quieres?</label>
+          <select id="p-tipo" required class="w-full rounded-xl bg-noche2 border border-white/10 focus:border-oro focus:ring-1 focus:ring-oro outline-none px-4 py-3 text-crema">
+            <option value="" disabled selected>Elige una opción</option><option>Para recoger</option><option>A domicilio</option><option>Comer en el lugar</option>
+          </select>
+        </div>
+        <div>
+          <label class="block font-cond uppercase tracking-wide text-xs text-cremadim mb-1.5" for="p-pedido">¿Qué se te antoja?</label>
+          <textarea id="p-pedido" rows="3" required placeholder="Ej: 20 alitas búfalo, 1 hamburguesa clásica, 2 cervezas" class="w-full rounded-xl bg-noche2 border border-white/10 focus:border-oro focus:ring-1 focus:ring-oro outline-none px-4 py-3 text-crema placeholder:text-cremadim/40"></textarea>
+        </div>
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-oro text-noche font-700 text-base px-6 py-4 hover:bg-orod transition shadow-lg shadow-oro/25">
+          <svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 29l8.13-1.55a12 12 0 0 0 3.9.65h.01C22.68 28.1 28 22.7 28 16.06 28 9.42 22.68 3 16.04 3Zm0 21.9c-1.2 0-2.38-.2-3.5-.6l-.25-.1-4.83.92.98-4.7-.16-.24a9.9 9.9 0 0 1-1.52-5.24c0-5.5 4.48-9.98 10-9.98 5.5 0 9.96 4.48 9.96 9.98 0 5.5-4.47 9.96-9.96 9.96Zm5.46-7.46c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+          Enviar pedido
+        </button>
+        <p class="text-center text-xs text-cremadim/60">Se abrirá WhatsApp con tu pedido listo para enviar.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== UBICACIÓN ===================== -->
+<section id="ubicacion" class="relative bg-noche">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 py-20 sm:py-28">
+    <div class="grid lg:grid-cols-2 gap-10 lg:gap-14 items-stretch">
+      <div class="reveal">
+        <p class="font-cond uppercase tracking-[.3em] text-oro text-xs sm:text-sm mb-3">Dónde y cuándo</p>
+        <h2 class="disp uppercase text-4xl sm:text-5xl leading-[.95] text-crema">Cae al bar</h2>
+        <div class="mt-7 flex items-start gap-3 text-crema/85"><span class="text-oro mt-1">📍</span><p>Av. Mariano Otero 1408, Jardines Plaza del Sol,<br>44510 Guadalajara, Jal.</p></div>
+        <div class="mt-6">
+          <h3 class="font-cond uppercase tracking-wide text-sm text-oro mb-3">Horario</h3>
+          <ul class="text-crema/85 text-[15px] divide-y divide-white/5 max-w-sm">
+            <li class="flex justify-between py-2"><span>Martes a sábado</span><span class="text-cremadim">2:00 pm – 10:00 pm</span></li>
+            <li class="flex justify-between py-2"><span>Domingo</span><span class="text-cremadim">12:00 pm – 7:00 pm</span></li>
+            <li class="flex justify-between py-2"><span>Lunes</span><span class="text-cremadim">Cerrado</span></li>
+          </ul>
+        </div>
+        <a href="https://www.google.com/maps/dir/?api=1&destination=Starwings%20Expo%2C%20Av%20Mariano%20Otero%201408%2C%20Jardines%20Plaza%20del%20Sol%2C%20Guadalajara&destination_place_id=ChIJreqfW4atKIQROLsaJWqDah4" target="_blank" rel="noopener" class="mt-8 inline-flex items-center gap-2 rounded-full bg-oro text-noche font-700 px-6 py-3.5 hover:bg-orod transition shadow-lg shadow-oro/25">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          Cómo llegar
+        </a>
+      </div>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=Starwings%20Expo%2C%20Av%20Mariano%20Otero%201408%2C%20Jardines%20Plaza%20del%20Sol%2C%20Guadalajara&destination_place_id=ChIJreqfW4atKIQROLsaJWqDah4" target="_blank" rel="noopener" class="reveal d1 group relative block rounded-2xl overflow-hidden card-sh min-h-[300px] lg:min-h-full">
+        <img src="img/mapa.jpg" alt="Ubicación de Starwings Expo en el mapa — Plaza del Sol, Guadalajara" class="w-full h-full object-cover min-h-[300px] group-hover:scale-[1.03] transition duration-700">
+        <div class="absolute inset-0" style="background:linear-gradient(180deg,transparent 55%,rgba(10,10,10,.82) 100%)"></div>
+        <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between gap-3">
+          <span class="inline-flex items-center gap-2 font-cond uppercase tracking-wide text-sm text-crema drop-shadow"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffb612" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg> Starwings Expo</span>
+          <span class="inline-flex items-center rounded-full bg-oro text-noche font-700 text-xs uppercase tracking-wide px-3.5 py-2 group-hover:bg-orod transition">Ver en Maps</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="relative bg-noche2 border-t border-oro/15">
+  <div class="mx-auto max-w-6xl px-5 sm:px-6 py-12">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-8">
+      <div>
+        <div class="flex items-center gap-2.5"><span class="text-2xl">🏈</span><span class="flex flex-col leading-none"><span class="disp uppercase text-xl text-crema">Starwings <span class="text-oro">Expo</span></span><span class="font-cond uppercase tracking-[.3em] text-oro text-[10px]">Sports Bar · GDL</span></span></div>
+        <p class="mt-3 text-cremadim text-sm max-w-xs leading-relaxed">Alitas, hamburguesas y cerveza fría mientras ves los partidos. La casa de #SteelersNation en Plaza del Sol.</p>
+      </div>
+      <div class="flex flex-col gap-3">
+        <a href="https://wa.me/523313068143" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 text-crema hover:text-oro transition"><svg width="20" height="20" viewBox="0 0 32 32" fill="currentColor"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 29l8.13-1.55a12 12 0 0 0 3.9.65h.01C22.68 28.1 28 22.7 28 16.06 28 9.42 22.68 3 16.04 3Zm0 21.9c-1.2 0-2.38-.2-3.5-.6l-.25-.1-4.83.92.98-4.7-.16-.24a9.9 9.9 0 0 1-1.52-5.24c0-5.5 4.48-9.98 10-9.98 5.5 0 9.96 4.48 9.96 9.98 0 5.5-4.47 9.96-9.96 9.96Z"/></svg> WhatsApp · 33 1306 8143</a>
+        <a href="https://instagram.com/starwings_expogdl" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 text-crema hover:text-oro transition"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> @starwings_expogdl</a>
+      </div>
+    </div>
+    <div class="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row justify-between gap-2 text-xs text-cremadim/60">
+      <p>© <span id="year"></span> Starwings Expo · Jardines Plaza del Sol, Guadalajara, Jalisco.</p>
+      <p>Alitas, cheve y los partidos. 🏈</p>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/523313068143" target="_blank" rel="noopener" aria-label="WhatsApp" class="fixed bottom-5 right-5 z-50 inline-flex items-center justify-center w-14 h-14 rounded-full bg-[#25D366] text-white shadow-2xl shadow-black/40 hover:scale-105 transition">
+  <svg width="30" height="30" viewBox="0 0 32 32" fill="currentColor"><path d="M16.04 3C9.4 3 4 8.4 4 15.04c0 2.12.55 4.19 1.6 6.02L4 29l8.13-1.55a12 12 0 0 0 3.9.65h.01C22.68 28.1 28 22.7 28 16.06 28 9.42 22.68 3 16.04 3Zm0 21.9c-1.2 0-2.38-.2-3.5-.6l-.25-.1-4.83.92.98-4.7-.16-.24a9.9 9.9 0 0 1-1.52-5.24c0-5.5 4.48-9.98 10-9.98 5.5 0 9.96 4.48 9.96 9.98 0 5.5-4.47 9.96-9.96 9.96Zm5.46-7.46c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const hamb=document.getElementById('hamb'),mob=document.getElementById('mobmenu');
+  hamb.addEventListener('click',()=>{mob.style.maxHeight=mob.style.maxHeight&&mob.style.maxHeight!=='0px'?'0px':'380px';});
+  mob.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{mob.style.maxHeight='0px';}));
+  const nav=document.getElementById('nav');
+  const onScroll=()=>{ if(window.scrollY>60) nav.classList.add('bg-noche/92','backdrop-blur','shadow-lg','shadow-black/30'); else nav.classList.remove('bg-noche/92','backdrop-blur','shadow-lg','shadow-black/30'); };
+  onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  document.getElementById('form-pedido').addEventListener('submit',e=>{
+    e.preventDefault();
+    const n=document.getElementById('p-nombre').value.trim(),t=document.getElementById('p-tipo').value,p=document.getElementById('p-pedido').value.trim();
+    const texto='¡Hola Starwings Expo! 🏈 Quiero hacer un pedido:\n\n👤 Nombre: '+n+'\n🛍️ Modalidad: '+t+'\n📝 Pedido: '+p+'\n\n¿Me confirman? ¡Gracias!';
+    window.open('https://wa.me/523313068143?text='+encodeURIComponent(texto),'_blank');
+  });
+</script>
+</body>
+</html>
